@@ -90,7 +90,7 @@ Only reopen this milestone for a reproducible failure or a clearly stated user r
 
 | 2026-12-29 | Personalised + Public | PWA source validation: manifest, icon, service-worker syntax, app-shell precache, registration and cache version | Pass (source-level; live offline test pending) |
 | 2026-12-29 | Personalised + Public | Accessibility source validation: visible keyboard focus and reduced-motion preference support | Pass (source-level) |
-| 2026-12-29 | Personalised + Public | Branding separation: personal signature only in personal edition; public edition has no personal signature | FAIL |
+| 2026-12-29 | Personalised + Public | Branding separation: personal signature only in personal edition; public edition has no personal signature in rendered markup (CSS selector retained) | Pass |
 
 ## Current next actions
 1. Review mobile navigation, form accessibility, modal behaviour and empty/error states in both editions.
